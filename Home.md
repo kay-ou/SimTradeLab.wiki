@@ -7,7 +7,7 @@ Welcome to the ptradeSim wiki!
 
 ## 📋 文档结构
 
-### 1. [API_DOCUMENTATION.md](API_DOCUMENTATION.md) - 完整API文档
+### 1. [API_DOCUMENTATION.md](PtradeSim-API%E6%96%87%E6%A1%A3) - 完整API文档
 **内容：** 详细的API函数说明和参数介绍
 - 📊 市场数据接口 (get_price, get_history, get_current_data等)
 - 💰 财务数据接口 (get_fundamentals, get_income_statement等)
@@ -19,7 +19,7 @@ Welcome to the ptradeSim wiki!
 
 **适用对象：** 需要详细了解API函数的开发者
 
-### 2. [API_QUICK_REFERENCE.md](API_QUICK_REFERENCE.md) - API快速参考
+### 2. [API_QUICK_REFERENCE.md](ptradeSim-API-%E5%BF%AB%E9%80%9F%E5%8F%82%E8%80%83) - API快速参考
 **内容：** 常用API的速查表和代码模板
 - 🚀 常用API速查表
 - 📋 字段速查表 (价格数据、财务数据、技术指标)
@@ -40,13 +40,6 @@ Welcome to the ptradeSim wiki!
 
 **适用对象：** 学习如何使用API构建策略的开发者
 
-### 4. [test_api_documentation.py](test_api_documentation.py) - API测试脚本
-**内容：** 验证API文档准确性的测试代码
-- 🧪 API接口功能测试
-- 🔄 API兼容性测试
-- 📚 文档示例代码验证
-
-**适用对象：** 验证API功能和文档准确性
 
 ## 🚀 快速开始
 
