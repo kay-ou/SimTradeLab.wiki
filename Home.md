@@ -153,16 +153,6 @@ snapshot = get_market_snapshot(stocks, fields=['close', 'change', 'pct_change'])
 
 ## 📚 相关资源
 
-### 项目文档
-- [项目README](README.md) - 项目总体介绍
-- [策略开发指南](strategies/README.md) - 策略开发教程
-- [测试文档](tests/README.md) - 测试说明
-
-### 增强功能文档
-- [市场数据增强](tests/MARKET_DATA_ENHANCEMENT.md) - 市场数据功能详解
-- [财务接口增强](tests/FINANCIAL_APIS_ENHANCEMENT.md) - 财务数据功能详解
-- [项目状态总结](tests/PROJECT_STATUS_SUMMARY.md) - 项目整体状态
-
 ### 示例代码
 - [策略示例](strategies/) - 完整的策略实现示例
 - [测试用例](tests/) - API功能测试用例
